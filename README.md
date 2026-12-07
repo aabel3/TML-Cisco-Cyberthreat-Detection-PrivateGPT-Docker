@@ -6,7 +6,7 @@ A hands-on cybersecurity lab that detects compromised and offline hosts in a **C
 ![AI](https://img.shields.io/badge/AI-TML%20%7C%20PrivateGPT-blueviolet)
 ![Network](https://img.shields.io/badge/Network-Cisco%20Packet%20Tracer-1BA0D7)
 
-**Last updated:** November 2026
+**Last updated:** November 17 2026
 
 ---
 
